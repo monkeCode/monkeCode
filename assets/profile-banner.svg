@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-labelledby="title">
+  <title id="title">monkeCode — pixel-art terminal with a cat</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#171427"/>
+      <stop offset="1" stop-color="#241632"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#50385f" opacity=".35"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="878" height="234" rx="19"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0h880v236H0z" fill="url(#bg)"/>
+    <path d="M580 45h300v191H580z" fill="url(#grid)"/>
+    <path d="M0 0h880v45H0z" fill="#211b33"/>
+    <path d="M0 45.5h880" stroke="#49395d"/>
+    <circle cx="25" cy="23" r="4" fill="#f190dd"/>
+    <circle cx="41" cy="23" r="4" fill="#f5cb92"/>
+    <circle cx="57" cy="23" r="4" fill="#91e7cd"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="440" y="28" fill="#cbbada" font-size="14" text-anchor="middle">~/github/profile</text>
+    <text x="44" y="88" fill="#91e7cd" font-size="17" font-weight="700">$ whoami</text>
+    <text x="40" y="156" fill="#fff5fe" font-size="67" font-weight="700" letter-spacing="-3">monke<tspan fill="#f190dd">Code</tspan></text>
+    <text x="44" y="196" fill="#dfcde9" font-size="19">ML / Backend / Game Dev</text>
+  </g>
+  <circle cx="727" cy="141" r="73" fill="#261932" stroke="#654774" stroke-dasharray="3 6"/>
+  <g transform="translate(667 81) scale(6)" shape-rendering="crispEdges">
+    <path d="M3 3h2v1h2v2h6V4h2V3h2v5h1v7h-1v2h-2v1H5v-1H3v-2H2V8h1z" fill="#f190dd"/>
+    <path d="M4 5h1v1h1v1H4zm11 0h1v2h-2V6h1z" fill="#733d77"/>
+    <path d="M5 10h3v2H5zm7 0h3v2h-3zm-3 3h2v1H9zm-1 1h1v1H8zm3 0h1v1h-1z" fill="#25182e"/>
+    <path d="M3 13h3v1H3zm11 0h3v1h-3z" fill="#ffe0ee"/>
+  </g>
+  <path d="M625 103h12m-6-6v12m172 56h14m-7-7v14" stroke="#91e7cd" stroke-width="2"/>
+  <path d="M790 86h6v6h-6zM636 178h4v4h-4z" fill="#f190dd"/>
+  <rect x=".5" y=".5" width="879" height="235" rx="19" fill="none" stroke="#604771"/>
+</svg>
